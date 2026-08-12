@@ -34,9 +34,9 @@
 Після публікації CFE-файлів у каталозі `releases` використовуйте прямі посилання:
 
 <p align="center">
-  <a href="releases/EasyBusyChat_v0.8.2.cfe?raw=1"><strong>⬇️ Завантажити EasyBusyChat v0.8.2</strong></a>
+  <a href="releases/EasyBusyChat_v0.8.2.cfe"><strong>⬇️ Завантажити EasyBusyChat v0.8.2</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="releases/EasyBusyChatUniversal_v0.8.2.cfe?raw=1"><strong>⬇️ Завантажити EasyBusyChatUniversal v0.8.2</strong></a>
+  <a href="releases/EasyBusyChatUniversal_v0.8.2.cfe"><strong>⬇️ Завантажити EasyBusyChatUniversal v0.8.2</strong></a>
 </p>
 
 > `EasyBusyChat.cfe` призначений для BAS Малий бізнес із робочим місцем «Контакт-центр». Для інших підтримуваних конфігурацій завантажуйте `EasyBusyChatUniversal.cfe`.
